@@ -1,0 +1,26 @@
+ShareLoop Community Exchange Platform
+
+/
+  app.py                         Root development entry point
+  README.md
+  PROJECT_STRUCTURE.txt
+  requirements.txt
+  .gitignore
+  /backend
+    run.py                       Flask + Socket.IO entry point / create-admin CLI
+    requirements.txt
+    .env.example
+    /app
+      __init__.py                Flask application factory and page routes
+      models.py                  SQLAlchemy data models
+      routes.py                  Authentication, item, exchange, request, chat APIs
+      /templates
+        welcome.html             Branded sparkle welcome / Get started
+        auth.html                Separate login and registration page
+        exchange.html            Community workspace and separate modules
+        index.html               Legacy redirect page
+      /static
+        style.css                Responsive ShareLoop design system
+        auth.js                  Login / registration interactions
+        exchange.js              Resource, request and community interactions
+    /uploads                    Uploaded resource images
